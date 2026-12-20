@@ -10,8 +10,7 @@ Here are terms that, once encoded in base64, mean something (in leet speak).
 Here are password hashes that contain identifiable text parts:  
 ``$1$tarzan$bGSmOkedY3nxnPq66FVV51``    # This is a hash for "poetry" with salt "tarzan" and containing "SmOked".
 
-$ openssl passwd -1 -salt Olivier 'OLIvIeR_hEen_47'
-
+$ openssl passwd -1 -salt Olivier 'OLIvIeR_hEen_47'  
 $1$Olivier$heenJ8wPcaoqP047U.hVd1
 
 ## Sed
@@ -27,8 +26,8 @@ Poor man's command interpreter:
 
 ## Catastrophic RegEx
 ``grep '\(.*\)\(.*\)\(\1\|\2*\)*'``     # Just launch and wait, no input needed.  
-``grep '\(\(stack\)*\)\(\(overflow\)*\)\(\1*\|\3*\)*'``            # Variant.
-``grep -E '((stack)*)((overflow)*)(\1*|\3*)*'``                    # Using extended regex.
+``grep '\(\(stack\)*\)\(\(overflow\)*\)\(\1*\|\3*\)*'``            # Variant.  
+``grep -E '((stack)*)((overflow)*)(\1*|\3*)*'``                    # Using extended regex.  
 ``for I in {0..63}; do (grep '\(.*\)\(.*\)\(\1\|\2*\)*' &) done``  # Burn CPU and RAM.  
 
 ## Encoding
