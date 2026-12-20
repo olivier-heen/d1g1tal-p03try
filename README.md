@@ -11,6 +11,7 @@ Here are password hashes that contain identifiable text parts:
 ``$1$tarzan$bGSmOkedY3nxnPq66FVV51``    # This is a hash for "poetry" with salt "tarzan" and containing "SmOked".
 
 $ openssl passwd -1 -salt Olivier 'OLIvIeR_hEen_47'
+
 $1$Olivier$heenJ8wPcaoqP047U.hVd1
 
 ## Sed
